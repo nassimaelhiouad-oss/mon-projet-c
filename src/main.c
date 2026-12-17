@@ -21,7 +21,7 @@ int main() {
 
     printf("=== Calculatrice basique === Nassima\n\n");
     printf("Valeurs initiales: x=%d, y=%d\n\n", x, y);
-
+printf(" Multiplication ajoutee ");
     printf("Addition: %d + %d = %d\n", x, y, addition(x, y));
     printf("Soustraction: %d - %d = %d\n", x, y, soustraction(x, y));
     printf("Multiplication: %d * %d = %d\n", x, y, multiplication(x, y));
