@@ -9,7 +9,13 @@ float division(int a, int b) {
     if (b == 0) return 0;
     return (float)a / b;
 }
-
+int puissance(int base, int exposant) {
+    int resultat = 1;
+    for (int i = 0; i < exposant; i++) {
+        resultat *= base;
+    }
+    return resultat;
+}
 int main() {
     int x = 10, y = 5;
 
@@ -30,7 +36,6 @@ int main() {
     x = 15;
     y = 3;
     printf("Nouvelles valeurs: x=%d, y=%d\n", x, y);
-    printf("Addition: %d + %d = %d\n", x, y, addition(x, y));
-
+    printf("Addition: %d + %d = %d\n", x, y, addition(x, y))printf("Puissance: %d ^ %d = %d\n", 2, 3, puissance(2, 3));
     return 0;
 }
